@@ -1,4 +1,4 @@
-## **Welcome to the Flow Equivariant World Models (Flowm) wiki!**
+## **Welcome to the Flow Equivariant World Models (FloWM) wiki!**
 
 
 This codebase uses [Hydra](https://hydra.cc/) and [Pytorch Lightning](https://lightning.ai/docs/pytorch/stable/) to run experiments. Configurations are stored under the `./configurations/` directory, and they are configured hierarchically. Specific configuration options can be overrided from the command line. 
