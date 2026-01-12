@@ -25,6 +25,7 @@ python -m main +name=xxx dataset=xxx algorithm=xxx experiment=xxx ...
 | [[Algorithm]]            | Structure of algorithms, models, and guidelines for adding new ones.|
 | [[Training]]             | Commands for training all models (FloWM, Baselines).         |
 | [[Inference and Reproducing Results]]          | Commands for reproducing the experiment results of the paper.      |
+| [[VAE Information]]        | More information on using and training the VAE for DFoT and DFoT-SSM         |
 
 This repo is forked from [Boyuan Chen](https://boyuan.space/)'s research template [repo](https://github.com/buoyancy99/research-template). More specifically it is forked from the [DFoT](https://github.com/kwsong0113/diffusion-forcing-transformer) repo.
 
