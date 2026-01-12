@@ -1,3 +1,16 @@
+## Flow Equivariant World Models (FloWM)
+
+Please see the paper main text and appendix for a detailed description of the FloWM algoritihm. `algorithms/flowm_video.py` contains the main implementation of the Flow Equivariant World Model algorithm for video data, including model initialization, and pytorch lightning function overrides. The model code for the 2d model is stored in `algorithms/mem_wm/backbones/flowm/flowm_models_2d.py`, and the model code for the 3d model is stored in `algorithms/mem_wm/backbones/flowm/flowm_models_3d.py`.
+
+## Baseline implementations
+
+Please see the paper appendix for more information on the baseline algorithms. `algorithms/dfot_video.py` is the shared pytorch lightning algorithms file for both DFoT and DFoT-SSM. The model code for DFoT is based on CogVideoX's backbone (official code [here](https://github.com/zai-org/CogVideo)), combined with the official code of DFoT [here](https://github.com/kwsong0113/diffusion-forcing-transformer). Our implementation is stored in `algorithms/mem_wm/backbones/cogv/cogv_transformers.py`, and the diffusion implementation can be found at `algorithms/mem_wm/diffusion/gaussian_diffusion.py`. 
+
+The model code for [DFoT-SSM](https://ryanpo.com/ssm_wm/) is based on the official implementation shared by the author. Our implementation is stored in `algorithms/mem_wm/backbones/cogv/block_ssm.py`.
+
+## Adding your own algorithm:
+
+To add a new algorithm / model, see the examples in the pytorch lightning file `flowm_video.py` and pytorch model file `flowm_models_3d.py`. New configurations will be needed for a new algorithm. The model code is standard pytorch code and is initialized by the algorithm code. The standard practice is for the config options for the model to be passed through the `algorithm` branch in the hydra config.
 
 ## VAE
 
