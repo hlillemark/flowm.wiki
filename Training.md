@@ -5,6 +5,7 @@ Training will produce a wandb link that leads to the logs, and also a local dire
 Make sure to first download the data, see the [[Dataset]] page.
 - These commands assume `ckpt_map=default` (see `configurations/ckpt_map/default.yaml`).
 - `+name=...` is the run name (used for logging / output directories); feel free to change.
+- Feel free to change the batch size or number of devices in the shortcode config if it does not match your server setup.
 
 ## Blockworld Training
 
