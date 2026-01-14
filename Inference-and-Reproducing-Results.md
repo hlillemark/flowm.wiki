@@ -7,7 +7,9 @@ All logs are logged to the cloud on wandb automatically. Your training will prod
 
 Download the validation datasets first from the [[Dataset]] page! Please also download the checkpoints using the following script:
 
-
+```bash
+bash ./download_ckpts.sh
+```
 
 The list of the models are available here for [MNIST world](https://huggingface.co/flowm123/mnistworld-models) and here for [Blockworld](https://huggingface.co/flowm123/blockworld-models).
 
