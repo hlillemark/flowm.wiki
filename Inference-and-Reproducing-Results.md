@@ -13,6 +13,9 @@ bash ./download_ckpts.sh
 
 The list of the models are available here for [MNIST world](https://huggingface.co/flowm123/mnistworld-models) and here for [Blockworld](https://huggingface.co/flowm123/blockworld-models).
 
+- These commands assume `ckpt_map=default` (see `configurations/ckpt_map/default.yaml`).
+- `+name=...` is the run name (used for logging / output directories); feel free to change.
+
 ## Blockworld Inference Commands
 
 The following commands correspond to the paper inference configs under `configurations/shortcode/exp/blockworld/**/infer/`, use them to run inference on Block world: 

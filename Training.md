@@ -3,6 +3,8 @@
 Training will produce a wandb link that leads to the logs, and also a local directory to where the model checkpoints are saved. To resume the a run with your checkpoint, fill in the model training checkpoint path to `load=` or the model weights path to `algorithm.load_model_state`. To resume the same wandb run, fill in `resume={the_wandb_run_id}`. 
 
 Make sure to first download the data, see the [[Dataset]] page.
+- These commands assume `ckpt_map=default` (see `configurations/ckpt_map/default.yaml`).
+- `+name=...` is the run name (used for logging / output directories); feel free to change.
 
 ## Blockworld Training
 
